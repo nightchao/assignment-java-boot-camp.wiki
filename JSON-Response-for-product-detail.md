@@ -13,7 +13,6 @@
 	"noteUrl": "https://www.abc007.com/shoe/8001",
 	"rating": 3.5,
 	"ratingVote": 70,
-	"isEms": false,
 	"warranty": 14,
 	"dateExpiredPromotion": "28/02/2022",
 	"listImg": [
