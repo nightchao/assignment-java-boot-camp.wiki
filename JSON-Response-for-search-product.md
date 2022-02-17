@@ -5,12 +5,18 @@
 		"name": "test product 01",
 		"price": 10000,
 		"discount": 10,
+		"rating": 3.5,
+		"ratingVote": 70,
+		"isEms": false,
 		"province": "tak"
 	}, {
 		"productId": 1002,
 		"name": "test product 02",
 		"price": 10000,
 		"discount": 20,
+		"rating": 3.5,
+		"ratingVote": 70,
+		"isEms": false,
 		"province": "tak"
 	}]
 }
