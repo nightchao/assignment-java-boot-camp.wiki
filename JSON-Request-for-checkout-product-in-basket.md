@@ -3,7 +3,8 @@
 	"listBasket": [{
 		"productId": 1001,
 		"quantity": 1,
-		"price": 10000
+		"price": 10000,
+		"vat": null
 	}]
 }
 ```
