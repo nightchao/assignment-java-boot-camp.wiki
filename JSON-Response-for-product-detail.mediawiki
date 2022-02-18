@@ -1,6 +1,7 @@
 ```json
 {
 	"productId": 1001,
+	"quantity": 1,
 	"categoryId": 7878,
 	"name": "test product 01",
 	"description": "ใส่สบาย",
