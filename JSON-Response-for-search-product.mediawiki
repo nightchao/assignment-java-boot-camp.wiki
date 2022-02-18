@@ -1,5 +1,6 @@
 ```json
 {
+	"total": 5,
 	"listSearch": [{
 		"productId": 1001,
 		"name": "test product 01",
