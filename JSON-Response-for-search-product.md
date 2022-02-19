@@ -8,8 +8,8 @@
 		"discount": 10,
 		"rating": 3.5,
 		"ratingVote": 70,
-		"isEms": false,
-		"province": "tak"
+		"province": "tak",
+		"isEms": false
 	}, {
 		"productId": 1002,
 		"name": "test product 02",
@@ -17,8 +17,8 @@
 		"discount": 20,
 		"rating": 3.5,
 		"ratingVote": 70,
-		"isEms": false,
-		"province": "tak"
+		"province": "tak",
+		"isEms": false
 	}]
 }
 ```
