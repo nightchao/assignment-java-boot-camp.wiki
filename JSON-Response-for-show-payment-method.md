@@ -8,7 +8,7 @@
 		"name": "Book bank"
 	}, {
 		"paymentMethodId": 333,
-		"name": "Cash on delivery "
+		"name": "Cash on delivery"
 	}]
 }
 ```
